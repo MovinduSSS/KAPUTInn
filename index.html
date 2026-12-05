@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17132b">
+  <meta name="description" content="ට්‍රැක් පැනපු උන් — අපිට පිස්සු නෑ, අනිත් අයට තේරෙන්නෙ නෑ!">
+  <title>ට්‍රැක් පැනපු උන් 🤪</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800;900&family=Nunito:wght@400;600;700;800;900;1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-orb orb-one"></div><div class="bg-orb orb-two"></div><div class="bg-orb orb-three"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Home"><span class="brand-mark">🤪</span><span>ට්‍රැක් පැනපු <b>උන්</b><small>THE FRIENDS UNIVERSE</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home" class="nav-link active">🏠 Home</a>
+      <a href="#people" class="nav-link">🤡 Characters</a>
+      <a href="#memes" class="nav-link">💀 Meme Factory</a>
+      <a href="#parliament" class="nav-link">🗳️ Parliament</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="page active-page">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> EST. 2026 · FRIENDS ONLY IN SPIRIT</div>
+          <h1>ට්‍රැක් පැනපු <span>උන්</span><i>🤪</i></h1>
+          <p class="hero-sub">අපිට පිස්සු නෑ... <b>අනිත් අයට තේරෙන්නෙ නෑ!</b> 😂</p>
+          <p class="hero-text">Memes, අමුතු වැඩ, සහ අපේ සෙට් එකේ legendary චරිත — ඔක්කොම එකම තැනක.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#people">සෙට් එක බලමු <span>↗</span></a></div>
+          <div class="hero-stats"><div><b>06</b><span>LEGENDARY PEOPLE</span></div><div><b>∞</b><span>RANDOM MOMENTS</span></div><div><b>0%</b><span>NORMALITY</span></div></div>
+        </div>
+        <div class="hero-art">
+          <div class="sticker sticker-top">NO LOGIC<br>JUST VIBES ✨</div>
+          <div class="planet"><span>😂</span><i>🤪</i><b>CHAOS<br>CLUB</b></div>
+          <div class="sticker sticker-bottom">අවුලක් නෑ<br>අපි හුරුයි 💅</div>
+          <div class="spark s1">✦</div><div class="spark s2">✷</div><div class="spark s3">✧</div>
+        </div>
+      </div>
+      <div class="section-heading"><div><span class="kicker">THE DAILY NONSENSE</span><h2>අද දවසේ ආතල් එක 😭</h2></div><button class="text-btn" id="newQuote">වෙන එකක් දාන්න ↻</button></div>
+      <div class="quote-card"><div class="quote-icon">❝</div><p id="quoteText">අපේ සෙට් එකේ normal කෙනෙක් හොයන එක, Wi-Fi නැතුව YouTube බලනවා වගේ වැඩක්.</p><span id="quoteBy">— KAPUTI ARCHIVES</span></div>
+      <div class="home-grid" style="grid-template-columns:repeat(2,1fr)">
+        <a class="feature-card feature-pink" href="#people"><span class="feature-emoji">🤡</span><div><h3>අපේ චරිත</h3><p>එක එක්කෙනාගේ legendary descriptions.</p></div><b>↗</b></a>
+        <a class="feature-card feature-yellow" href="#memes"><span class="feature-emoji">💀</span><div><h3>Meme Factory</h3><p>Memes හදන්න, save කරගන්න.</p></div><b>↗</b></a>
+      </div>
+      <div class="notice"><span>ℹ️</span><p><b>පුංචි දැනුම්දීමක්:</b> මේක static website එකක්. Posts, votes සහ photos save වෙන්නේ මේ browser එකේ විතරයි. Link එක තියෙන හැමෝටම site එක බලන්න පුළුවන්.</p></div>
+    </section>
+
+    <section id="people" class="page">
+      <div class="page-intro"><span class="kicker">THE MAIN CHARACTERS</span><h1>අපේ <span>පිස්සෝ</span> 🤡</h1><p>එකෙක්ට එක personality එකක්. හැබැයි normal එකෙක් නම් නෑ.</p></div>
+      <div class="people-grid" id="peopleGrid"></div>
+    </section>
+
+    <section id="memes" class="page">
+      <div class="page-intro"><span class="kicker">CERTIFIED NONSENSE</span><h1>Meme <span>Factory</span> 💀</h1><p>අද meme එකේ target එක කවුද? 😭</p></div>
+      <div class="meme-maker">
+        <div class="meme-preview" id="memePreview"><div class="meme-top" id="memeTop">WHEN THE TEACHER SAYS</div><div class="meme-face">🤡</div><div class="meme-bottom" id="memeBottom">"GROUP WORK"</div><span class="meme-watermark">TRACK PANAPU UN</span></div>
+        <div class="meme-controls"><label>උඩ text එක<input id="topText" maxlength="70" value="WHEN THE TEACHER SAYS"></label><label>යට text එක<input id="bottomText" maxlength="70" value='"GROUP WORK"'></label><label>Emoji එක<select id="memeEmoji"><option>🤡</option><option>😭</option><option>💀</option><option>🤪</option><option>🗿</option><option>😂</option><option>🐸</option><option>🍕</option></select></label><button class="btn btn-primary" id="downloadMeme">Download meme ↓</button><p class="tiny-note">ඔයාගේ meme එක image එකක් විදිහට download කරගන්න පුළුවන්.</p></div>
+      </div>
+    </section>
+
+    <section id="parliament" class="page">
+      <div class="page-intro"><span class="kicker">DEMOCRACY BUT MAKE IT CHAOTIC</span><h1>Pissu <span>Parliament</span> 🗳️</h1><p>අපේ සෙට් එකේ unofficial awards. Vote එකක් දාන්න!</p></div>
+      <div class="poll-layout"><div class="poll-card"><span class="poll-tag">MONTHLY AWARD #01</span><h2>🤣 වැඩියෙන්ම හිනා වෙන කෙනා?</h2><div id="pollOptions" class="poll-options"></div><button class="btn btn-primary" id="voteBtn">Cast my vote</button><button class="text-btn" id="resetPoll">Reset local poll</button><div id="pollResults" class="poll-results"></div></div><aside class="poll-side"><div class="side-emoji">🏆</div><h3>Hall of Fame</h3><p>Vote කරලා unofficial winner තෝරමු. මේ votes මේ browser එකට පමණයි.</p><div class="award-chip">✨ MOST CHAOTIC</div><div class="award-chip">😂 LAUGH MACHINE</div><div class="award-chip">🍕 FOOD LEGEND</div></aside></div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">🤪 ට්‍රැක් පැනපු උන්</div><p>අපි එකතු වුණාම තමයි අවුල පටන් ගන්නේ. ❤️</p><span>MADE WITH CHAOS · 2026</span></footer>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
