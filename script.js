@@ -5,6 +5,15 @@ const friends = [
  {name:"ඔසදි",emoji:"🍕",role:"THE CHAOS FRIEND",tag:"ට්‍රැක් + food = ඔසදි",accent:"#40bda0",soft:"#dff8f0",desc:"ඔසදිට හොඳටම ට්‍රැක් 🤣🤯. එයා වගේම ට්‍රැක් පැනපු යාළුවො ටිකක් ඉන්නවා 🥴💃. ඒ වගේම කෑමවලට පෙරේතයි 🍔🍟🍕😂❤️❤️❤️."},
  {name:"ෂයිනි",emoji:"🐦",role:"THE KAPUTI",tag:"හැම වැඩකටම ඉස්සරහින්",accent:"#4ca7e8",soft:"#e0f3ff",desc:"ෂයිනි. ඔන්න හොදම චරිතෙට ආවා.මේ ඉන්නෙ අපෙ සෙට් එකේ කපුටි. කපුටිගෙ හොදම සීන් එක තමා කරන හැම වැඩකටම  පුක දෙන්න යනවා .හැබැයි ආතල් චරිතයක් . 🐦😂❤️"},
  {name:"එරංගි",emoji:"👖",role:"THE UNFORGETTABLE",tag:"කලිසම් දැක්කම මතක් වෙනවා",accent:"#b27bea",soft:"#f1e6ff",desc:" එරංගි .එරංගි කියන්නෙ අමතක කරන්න බැරි චරිතයක් .කලිසමක් දැක්ක ගමන් මතක්  වෙන්නේ එරංගිව එරංගිගෙ වැඩේ ඉතිම් කලිසම් අස්සට අත දාන අමුතු චරිතයක්.එරංගි ගොඩක් ම කැමති මලීෂා කියන නමට.👖🤭💜"}
+ {
+  name: "මොවිදු",
+  emoji: "👤",
+  role: "DATA NOT FOUND",
+  tag: "PROFILE CORRUPTED",
+  accent: "#ff4d6d",
+  soft: "#2a1725",
+  desc: "⚠️ Unable to load character information... Name: UNKNOWN | Details: CLASSIFIED | Status: 404 — Character Not Found. මේ චරිතය ගැන තොරතුරු ලබාගත නොහැක. 🤖"
+}
 ];
 const quotes=["අපේ සෙට් එකේ normal කෙනෙක් හොයන එක, Wi-Fi නැතුව YouTube බලනවා වගේ වැඩක්. 😂","අදත් plan එකක් තිබුණා... ඒත් අපි හම්බුණා. 💀","අපේ group chat එක කියන්නේ වෙනම විශ්වයක්. 🛸","අපිට solution ඕන නෑ. තව ප්‍රශ්න ටිකක් ඇති. 🤣","කවුරුත් serious වෙන්න එපා. මේක අපේ සෙට් එක. 🤪"];
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
