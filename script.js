@@ -12,7 +12,7 @@ const friends = [
   tag: "PROFILE CORRUPTED",
   accent: "#ff4d6d",
   soft: "#2a1725",
-  desc: "⚠️ Unable to load character information... Name: UNKNOWN | Details: CLASSIFIED | Status: 404 — Character Not Found. මේ චරිතය ගැන තොරතුරු ලබාගත නොහැක. 🤖"
+  desc: "⚠️ Unable to load character information... Name: UNKNOWN | Details: CLASSIFIED | Status: 404 — Character Not Found. "
 }
 ];
 const quotes=["අපේ සෙට් එකේ normal කෙනෙක් හොයන එක, Wi-Fi නැතුව YouTube බලනවා වගේ වැඩක්. 😂","අදත් plan එකක් තිබුණා... ඒත් අපි හම්බුණා. 💀","අපේ group chat එක කියන්නේ වෙනම විශ්වයක්. 🛸","අපිට solution ඕන නෑ. තව ප්‍රශ්න ටිකක් ඇති. 🤣","කවුරුත් serious වෙන්න එපා. මේක අපේ සෙට් එක. 🤪"];
