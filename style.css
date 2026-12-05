@@ -1,1 +1,1406 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#f8f6ff;color:#211d35;font-family:"Nunito","Noto Sans Sinhala",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.bg-orb{position:fixed;border-radius:50%;filter:blur(2px);opacity:.22;z-index:-1;pointer-events:none}.orb-one{width:340px;height:340px;background:#ff6b9d;top:12%;left:-180px}.orb-two{width:420px;height:420px;background:#8d7aff;right:-230px;top:40%}.orb-three{width:300px;height:300px;background:#ffd45d;bottom:-180px;left:30%}.topbar{height:78px;position:sticky;top:0;z-index:20;background:rgba(248,246,255,.88);backdrop-filter:blur(18px);border-bottom:1px solid #e9e4f5;display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100vw - 1160px)/2),5%)}.brand{display:flex;align-items:center;gap:10px;font-weight:1000;font-size:17px;line-height:1.15}.brand-mark{width:43px;height:43px;border-radius:14px;background:#ffdf62;display:grid;place-items:center;font-size:25px;transform:rotate(-7deg)}.brand small{display:block;font-size:9px;letter-spacing:2px;color:#8d86a6;margin-top:4px}.topbar nav{display:flex;gap:5px}.nav-link{padding:10px 12px;border-radius:12px;font-size:12px;font-weight:900;color:#77718e;transition:.2s}.nav-link:hover,.nav-link.active{background:#211d35;color:white}.menu-toggle{display:none;border:0;background:#211d35;color:white;border-radius:10px;padding:9px 12px;font-size:20px}.page{display:none;max-width:1160px;margin:auto;padding:55px 24px 85px;min-height:75vh}.page.active-page{display:block;animation:fadeUp .45s ease}@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}.hero{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:35px;padding:40px 0 70px}.eyebrow,.kicker{font-size:10px;letter-spacing:2px;font-weight:1000;color:#9188aa}.live-dot{display:inline-block;width:8px;height:8px;background:#48c78e;border-radius:50%;margin-right:7px;box-shadow:0 0 0 4px #48c78e22}.hero h1{font-family:"Noto Sans Sinhala","Nunito",sans-serif;font-size:clamp(38px,6vw,70px);line-height:1.25;letter-spacing:-2px;margin:20px 0 12px;font-weight:900}.hero h1 span,.page-intro h1 span{color:#ff4f83}.hero h1 i{font-style:normal;font-size:.7em;display:inline-block;transform:rotate(12deg)}.hero-sub{font-family:"Noto Sans Sinhala";font-size:19px;margin:0 0 12px}.hero-sub b{color:#795cf3}.hero-text,.page-intro p{color:#817b98;line-height:1.8;max-width:540px;font-size:14px}.hero-actions{display:flex;gap:10px;margin:27px 0 34px;flex-wrap:wrap}.btn{border:0;border-radius:13px;padding:13px 18px;font-weight:1000;font-size:12px;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:12px}.btn:hover{transform:translateY(-3px);filter:brightness(1.04)}.btn-primary{background:#765cf4;color:white;box-shadow:0 9px 22px #765cf433}.btn-ghost{background:white;color:#39334f;border:1px solid #e7e1f3}.hero-stats{display:flex;gap:28px}.hero-stats div{display:flex;flex-direction:column}.hero-stats b{font-size:24px;font-weight:1000}.hero-stats span{font-size:8px;letter-spacing:1.2px;color:#9992ad;font-weight:900}.hero-art{height:390px;position:relative;display:grid;place-items:center}.planet{width:280px;height:280px;border-radius:45% 55% 50% 50%;background:linear-gradient(145deg,#ffcf5a,#ff7197 60%,#9d79ff);box-shadow:inset -20px -22px 0 #6c4cc522,0 35px 65px #8b69d533;display:flex;align-items:center;justify-content:center;flex-direction:column;transform:rotate(-8deg);border:8px solid white;position:relative}.planet span{font-size:65px;position:absolute;top:28px;left:27px;transform:rotate(15deg)}.planet i{font-size:100px;font-style:normal;filter:drop-shadow(0 8px 4px #523e3333)}.planet b{font-size:18px;letter-spacing:4px;text-align:center;color:#fff;text-shadow:0 2px 5px #5b3477;line-height:1.15}.sticker{position:absolute;background:#fff;border:2px solid #211d35;border-radius:12px;padding:12px 16px;font-size:10px;font-weight:1000;letter-spacing:1px;box-shadow:5px 6px 0 #211d35;z-index:2}.sticker-top{top:38px;right:15px;transform:rotate(8deg)}.sticker-bottom{bottom:37px;left:10px;transform:rotate(-8deg);font-family:"Noto Sans Sinhala"}.spark{position:absolute;color:#ff5a91;font-size:42px}.s1{top:40px;left:60px}.s2{right:30px;bottom:75px;color:#7c65f6}.s3{left:55px;bottom:105px;color:#ffc94c}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:17px}.section-heading h2{font-family:"Noto Sans Sinhala";font-size:23px;margin:8px 0}.text-btn{background:none;border:0;color:#765cf4;font-weight:1000;font-size:11px;cursor:pointer;padding:8px}.quote-card{background:#211d35;color:white;border-radius:22px;padding:27px 32px;position:relative;overflow:hidden}.quote-card:after{content:"😂";position:absolute;right:35px;top:5px;font-size:80px;opacity:.1}.quote-icon{font-size:35px;color:#ffcf5a}.quote-card p{font-family:"Noto Sans Sinhala";font-size:16px;line-height:1.7;max-width:750px}.quote-card span{font-size:9px;letter-spacing:2px;color:#aaa3c6;font-weight:900}.home-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:22px 0}.feature-card{padding:20px;border-radius:18px;display:flex;align-items:center;gap:14px;transition:.2s}.feature-card:hover{transform:translateY(-4px)}.feature-pink{background:#ffe0ea}.feature-yellow{background:#fff0bd}.feature-blue{background:#dfe4ff}.feature-emoji{font-size:34px}.feature-card h3{font-family:"Noto Sans Sinhala";font-size:14px;margin:0 0 6px}.feature-card p{font-size:10px;color:#77718e;margin:0;line-height:1.5}.feature-card>b{margin-left:auto;font-size:20px}.notice{display:flex;gap:12px;align-items:flex-start;background:#eeebfa;padding:14px 17px;border-radius:13px;color:#716a8b;font-size:11px;line-height:1.7}.notice p{margin:0}.page-intro{text-align:center;margin:15px auto 38px}.page-intro h1{font-family:"Noto Sans Sinhala";font-size:clamp(34px,5vw,52px);margin:12px 0}.page-intro p{margin:auto}.people-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.person-card{background:white;border:1px solid #eee9f6;border-radius:20px;padding:23px;box-shadow:0 10px 30px #45336b0a;position:relative;overflow:hidden}.person-card:before{content:"";height:6px;position:absolute;top:0;left:0;right:0;background:var(--accent)}.person-head{display:flex;align-items:center;gap:13px;margin:8px 0 17px}.avatar{width:58px;height:58px;border-radius:18px;background:var(--soft);display:grid;place-items:center;font-size:31px}.person-head h3{font-family:"Noto Sans Sinhala";margin:0;font-size:17px}.person-head span{font-size:9px;color:#9a93ac;font-weight:900;letter-spacing:1px}.person-card p{font-family:"Noto Sans Sinhala";font-size:12px;line-height:2;color:#6f6985;margin:0}.person-tag{display:inline-block;margin-top:17px;background:var(--soft);color:#5d5478;padding:7px 10px;border-radius:9px;font-size:9px;font-weight:1000}.upload-panel{background:white;border:1px solid #eee9f6;border-radius:20px;padding:22px;display:flex;justify-content:space-between;align-items:center;gap:20px}.upload-panel h3{font-family:"Noto Sans Sinhala";margin:0 0 7px;font-size:16px}.upload-panel p{font-size:11px;color:#918aa5;margin:0}.upload-panel form{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.upload-panel input[type=file]{max-width:180px;font-size:10px}.upload-panel input[type=text],.meme-controls input,.meme-controls select,.wall-compose input,.wall-compose textarea{border:1px solid #e9e4f1;background:#faf9fd;border-radius:10px;padding:11px 12px;outline:none;font-size:11px}.memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:22px}.memory-card{background:white;border-radius:17px;overflow:hidden;border:1px solid #eee9f6}.memory-card img{width:100%;height:210px;object-fit:cover;display:block}.memory-card div{padding:13px}.memory-card p{font-family:"Noto Sans Sinhala";font-size:12px;margin:0 0 8px}.memory-card button{border:0;background:none;color:#ff5c83;font-size:10px;font-weight:900;cursor:pointer}.empty-state{grid-column:1/-1;text-align:center;padding:50px;background:#fff;border-radius:18px;color:#9b94ad;display:flex;flex-direction:column;gap:8px}.empty-state:first-letter{font-size:30px}.empty-state b{color:#4a435f}.meme-maker{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;background:white;border:1px solid #eee9f6;border-radius:22px;padding:24px}.meme-preview{aspect-ratio:1/1;background:linear-gradient(140deg,#ffdc72,#ff8eaa 55%,#aa8aff);border:8px solid #211d35;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:22px;color:#211d35;position:relative;overflow:hidden}.meme-top,.meme-bottom{font-weight:1000;font-size:clamp(15px,2.5vw,25px);text-shadow:2px 2px white,-2px -2px white,2px -2px white,-2px 2px white;overflow-wrap:anywhere}.meme-face{font-size:clamp(80px,15vw,150px)}.meme-watermark{position:absolute;bottom:5px;right:8px;font-size:8px;font-weight:1000;letter-spacing:1px}.meme-controls{display:flex;flex-direction:column;gap:13px}.meme-controls label{display:flex;flex-direction:column;gap:6px;font-size:10px;font-weight:1000;color:#7f7895}.meme-controls input,.meme-controls select{width:100%;color:#29243d}.tiny-note{font-size:9px;color:#9b94ad;margin:0}.games-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.game-card{background:white;border:1px solid #eee9f6;border-radius:20px;padding:23px;min-height:330px;display:flex;flex-direction:column;align-items:flex-start}.game-icon{font-size:37px}.game-card h3{font-family:"Noto Sans Sinhala";font-size:16px;margin:12px 0 5px}.game-card>p{font-size:11px;color:#928ba5;line-height:1.6;margin:0 0 16px}.picker-result,.challenge-box{background:#f1edff;border-radius:12px;padding:16px;text-align:center;width:100%;font-family:"Noto Sans Sinhala";font-weight:1000;font-size:17px;margin:5px 0 15px;min-height:56px;display:grid;place-items:center}.game-card .btn{margin-top:auto}.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:7px;width:100%;margin-bottom:10px}.quiz-options button{border:1px solid #e9e4f1;background:#faf9fd;border-radius:9px;padding:9px 5px;font-size:10px;font-weight:900;cursor:pointer}.quiz-options button:hover{border-color:#765cf4}.quiz-feedback{min-height:22px;font-weight:900;color:#765cf4}.poll-layout{display:grid;grid-template-columns:1.3fr .7fr;gap:20px;max-width:900px;margin:auto}.poll-card,.poll-side{background:white;border:1px solid #eee9f6;border-radius:20px;padding:25px}.poll-tag{font-size:9px;letter-spacing:2px;color:#9a91b0;font-weight:1000}.poll-card h2{font-family:"Noto Sans Sinhala";font-size:20px}.poll-options{display:grid;gap:8px;margin:20px 0}.poll-option{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid #eee9f6;border-radius:11px;cursor:pointer;font-family:"Noto Sans Sinhala";font-size:12px}.poll-option input{accent-color:#765cf4}.poll-results{margin-top:16px;display:grid;gap:9px}.result-row{font-size:10px;color:#726b88}.result-bar{height:7px;background:#eeeaf7;border-radius:10px;margin-top:5px;overflow:hidden}.result-bar span{display:block;height:100%;background:#8b73fa;border-radius:10px}.poll-side{background:#211d35;color:white}.side-emoji{font-size:50px}.poll-side h3{font-family:"Noto Sans Sinhala"}.poll-side p{font-size:11px;color:#b9b2ce;line-height:1.7}.award-chip{border:1px solid #ffffff22;border-radius:9px;padding:9px;margin-top:8px;font-size:9px;font-weight:1000;letter-spacing:1px}.wall-compose{background:white;border:1px solid #eee9f6;border-radius:18px;padding:18px;display:grid;gap:10px;max-width:700px;margin:auto}.wall-compose textarea{min-height:90px;resize:vertical}.wall-compose .btn{justify-self:start}.wall-list{max-width:700px;margin:20px auto;display:grid;gap:10px}.wall-post{background:white;border:1px solid #eee9f6;border-radius:15px;padding:16px}.wall-post-head{display:flex;justify-content:space-between;align-items:center}.wall-post strong{font-family:"Noto Sans Sinhala";font-size:12px}.wall-post time{font-size:9px;color:#aaa3b8}.wall-post p{font-family:"Noto Sans Sinhala";font-size:12px;line-height:1.8;color:#6e6784;margin-bottom:0;overflow-wrap:anywhere}.delete-post{border:0;background:none;color:#ff6a8f;cursor:pointer;font-size:10px}footer{background:#211d35;color:white;text-align:center;padding:35px 20px}footer .footer-brand{font-family:"Noto Sans Sinhala";font-weight:1000;font-size:20px}footer p{font-family:"Noto Sans Sinhala";font-size:11px;color:#b9b2ce}footer span{font-size:8px;letter-spacing:2px;color:#837c9c;font-weight:900}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#211d35;color:white;padding:12px 18px;border-radius:12px;font-size:11px;font-weight:900;opacity:0;pointer-events:none;transition:.25s;z-index:50}.toast.show{opacity:1;transform:translate(-50%,0)}@media(max-width:900px){.topbar{padding:0 20px}.topbar nav{gap:0}.nav-link{font-size:10px;padding:9px 8px}.hero{gap:10px}.people-grid,.games-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:680px){.topbar{height:68px}.menu-toggle{display:block}.topbar nav{display:none;position:absolute;top:67px;left:12px;right:12px;background:white;padding:12px;border-radius:15px;box-shadow:0 15px 35px #211d3522;flex-direction:column}.topbar nav.open{display:flex}.nav-link{font-size:12px}.page{padding:35px 17px 60px}.hero{grid-template-columns:1fr;padding:25px 0 45px}.hero-art{height:300px;grid-row:1}.planet{width:220px;height:220px}.planet i{font-size:75px}.planet span{font-size:48px}.sticker-top{right:0;top:15px}.sticker-bottom{bottom:12px}.hero h1{font-size:43px}.hero-stats{gap:17px}.hero-stats b{font-size:20px}.hero-stats span{font-size:7px}.home-grid,.people-grid,.games-grid,.memory-grid{grid-template-columns:1fr}.feature-card{padding:15px}.upload-panel{align-items:stretch;flex-direction:column}.upload-panel form{display:grid}.upload-panel input[type=file]{max-width:none}.meme-maker{grid-template-columns:1fr;padding:15px}.meme-preview{max-width:430px;width:100%;margin:auto}.poll-layout{grid-template-columns:1fr}.section-heading{align-items:start}.quote-card{padding:20px}.quote-card p{font-size:13px}.page-intro h1{font-size:36px}}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    background: #f8f6ff;
+    color: #211d35;
+    font-family: "Nunito", "Noto Sans Sinhala", sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+.bg-orb {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(2px);
+    opacity: 0.22;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.orb-one {
+    width: 340px;
+    height: 340px;
+    background: #ff6b9d;
+    top: 12%;
+    left: -180px;
+}
+
+.orb-two {
+    width: 420px;
+    height: 420px;
+    background: #8d7aff;
+    right: -230px;
+    top: 40%;
+}
+
+.orb-three {
+    width: 300px;
+    height: 300px;
+    background: #ffd45d;
+    bottom: -180px;
+    left: 30%;
+}
+
+.topbar {
+    height: 78px;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(248, 246, 255, 0.88);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid #e9e4f5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 max(calc((100vw - 1160px) / 2), 5%);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 1000;
+    font-size: 17px;
+    line-height: 1.15;
+}
+
+.brand-mark {
+    width: 43px;
+    height: 43px;
+    border-radius: 14px;
+    background: #ffdf62;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    transform: rotate(-7deg);
+}
+
+.brand small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #8d86a6;
+    margin-top: 4px;
+}
+
+.topbar nav {
+    display: flex;
+    gap: 5px;
+}
+
+.nav-link {
+    padding: 10px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 900;
+    color: #77718e;
+    transition: 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #211d35;
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: #211d35;
+    color: white;
+    border-radius: 10px;
+    padding: 9px 12px;
+    font-size: 20px;
+}
+
+.page {
+    display: none;
+    max-width: 1160px;
+    margin: auto;
+    padding: 55px 24px 85px;
+    min-height: 75vh;
+}
+
+.page.active-page {
+    display: block;
+    animation: fadeUp 0.45s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    align-items: center;
+    gap: 35px;
+    padding: 40px 0 70px;
+}
+
+.eyebrow,
+.kicker {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 1000;
+    color: #9188aa;
+}
+
+.live-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #48c78e;
+    border-radius: 50%;
+    margin-right: 7px;
+    box-shadow: 0 0 0 4px #48c78e22;
+}
+
+.hero h1 {
+    font-family: "Noto Sans Sinhala", "Nunito", sans-serif;
+    font-size: clamp(38px, 6vw, 70px);
+    line-height: 1.25;
+    letter-spacing: -2px;
+    margin: 20px 0 12px;
+    font-weight: 900;
+}
+
+.hero h1 span,
+.page-intro h1 span {
+    color: #ff4f83;
+}
+
+.hero h1 i {
+    font-style: normal;
+    font-size: 0.7em;
+    display: inline-block;
+    transform: rotate(12deg);
+}
+
+.hero-sub {
+    font-family: "Noto Sans Sinhala";
+    font-size: 19px;
+    margin: 0 0 12px;
+}
+
+.hero-sub b {
+    color: #795cf3;
+}
+
+.hero-text,
+.page-intro p {
+    color: #817b98;
+    line-height: 1.8;
+    max-width: 540px;
+    font-size: 14px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 10px;
+    margin: 27px 0 34px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: 0;
+    border-radius: 13px;
+    padding: 13px 18px;
+    font-weight: 1000;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.04);
+}
+
+.btn-primary {
+    background: #765cf4;
+    color: white;
+    box-shadow: 0 9px 22px #765cf433;
+}
+
+.btn-ghost {
+    background: white;
+    color: #39334f;
+    border: 1px solid #e7e1f3;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 28px;
+}
+
+.hero-stats div {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-stats b {
+    font-size: 24px;
+    font-weight: 1000;
+}
+
+.hero-stats span {
+    font-size: 8px;
+    letter-spacing: 1.2px;
+    color: #9992ad;
+    font-weight: 900;
+}
+
+.hero-art {
+    height: 390px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.planet {
+    width: 280px;
+    height: 280px;
+    border-radius: 45% 55% 50% 50%;
+    background: linear-gradient(145deg, #ffcf5a, #ff7197 60%, #9d79ff);
+    box-shadow: inset -20px -22px 0 #6c4cc522, 0 35px 65px #8b69d533;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transform: rotate(-8deg);
+    border: 8px solid white;
+    position: relative;
+}
+
+.planet span {
+    font-size: 65px;
+    position: absolute;
+    top: 28px;
+    left: 27px;
+    transform: rotate(15deg);
+}
+
+.planet i {
+    font-size: 100px;
+    font-style: normal;
+    filter: drop-shadow(0 8px 4px #523e3333);
+}
+
+.planet b {
+    font-size: 18px;
+    letter-spacing: 4px;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 2px 5px #5b3477;
+    line-height: 1.15;
+}
+
+.sticker {
+    position: absolute;
+    background: #fff;
+    border: 2px solid #211d35;
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-size: 10px;
+    font-weight: 1000;
+    letter-spacing: 1px;
+    box-shadow: 5px 6px 0 #211d35;
+    z-index: 2;
+}
+
+.sticker-top {
+    top: 38px;
+    right: 15px;
+    transform: rotate(8deg);
+}
+
+.sticker-bottom {
+    bottom: 37px;
+    left: 10px;
+    transform: rotate(-8deg);
+    font-family: "Noto Sans Sinhala";
+}
+
+.spark {
+    position: absolute;
+    color: #ff5a91;
+    font-size: 42px;
+}
+
+.s1 {
+    top: 40px;
+    left: 60px;
+}
+
+.s2 {
+    right: 30px;
+    bottom: 75px;
+    color: #7c65f6;
+}
+
+.s3 {
+    left: 55px;
+    bottom: 105px;
+    color: #ffc94c;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 17px;
+}
+
+.section-heading h2 {
+    font-family: "Noto Sans Sinhala";
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.text-btn {
+    background: none;
+    border: 0;
+    color: #765cf4;
+    font-weight: 1000;
+    font-size: 11px;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.quote-card {
+    background: #211d35;
+    color: white;
+    border-radius: 22px;
+    padding: 27px 32px;
+    position: relative;
+    overflow: hidden;
+}
+
+.quote-card:after {
+    content: "😂";
+    position: absolute;
+    right: 35px;
+    top: 5px;
+    font-size: 80px;
+    opacity: 0.1;
+}
+
+.quote-icon {
+    font-size: 35px;
+    color: #ffcf5a;
+}
+
+.quote-card p {
+    font-family: "Noto Sans Sinhala";
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 750px;
+}
+
+.quote-card span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #aaa3c6;
+    font-weight: 900;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.feature-card {
+    padding: 20px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transition: 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+}
+
+.feature-pink {
+    background: #ffe0ea;
+}
+
+.feature-yellow {
+    background: #fff0bd;
+}
+
+.feature-blue {
+    background: #dfe4ff;
+}
+
+.feature-emoji {
+    font-size: 34px;
+}
+
+.feature-card h3 {
+    font-family: "Noto Sans Sinhala";
+    font-size: 14px;
+    margin: 0 0 6px;
+}
+
+.feature-card p {
+    font-size: 10px;
+    color: #77718e;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.feature-card>b {
+    margin-left: auto;
+    font-size: 20px;
+}
+
+.notice {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: #eeebfa;
+    padding: 14px 17px;
+    border-radius: 13px;
+    color: #716a8b;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.notice p {
+    margin: 0;
+}
+
+.page-intro {
+    text-align: center;
+    margin: 15px auto 38px;
+}
+
+.page-intro h1 {
+    font-family: "Noto Sans Sinhala";
+    font-size: clamp(34px, 5vw, 52px);
+    margin: 12px 0;
+}
+
+.page-intro p {
+    margin: auto;
+}
+
+.people-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.person-card {
+    background: white;
+    border: 1px solid #eee9f6;
+    border-radius: 20px;
+    padding: 23px;
+    box-shadow: 0 10px 30px #45336b0a;
+    position: relative;
+    overflow: hidden;
+}
+
+.person-card:before {
+    content: "";
+    height: 6px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: var(--accent);
+}
+
+.person-head {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 8px 0 17px;
+}
+
+.avatar {
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    background: var(--soft);
+    display: grid;
+    place-items: center;
+    font-size: 31px;
+}
+
+.person-head h3 {
+    font-family: "Noto Sans Sinhala";
+    margin: 0;
+    font-size: 17px;
+}
+
+.person-head span {
+    font-size: 9px;
+    color: #9a93ac;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.person-card p {
+    font-family: "Noto Sans Sinhala";
+    font-size: 12px;
+    line-height: 2;
+    color: #6f6985;
+    margin: 0;
+}
+
+.person-tag {
+    display: inline-block;
+    margin-top: 17px;
+    background: var(--soft);
+    color: #5d5478;
+    padding: 7px 10px;
+    border-radius: 9px;
+    font-size: 9px;
+    font-weight: 1000;
+}
+
+.upload-panel {
+    background: white;
+    border: 1px solid #eee9f6;
+    border-radius: 20px;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.upload-panel h3 {
+    font-family: "Noto Sans Sinhala";
+    margin: 0 0 7px;
+    font-size: 16px;
+}
+
+.upload-panel p {
+    font-size: 11px;
+    color: #918aa5;
+    margin: 0;
+}
+
+.upload-panel form {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.upload-panel input[type="file"] {
+    max-width: 180px;
+    font-size: 10px;
+}
+
+.upload-panel input[type="text"],
+.meme-controls input,
+.meme-controls select,
+.wall-compose input,
+.wall-compose textarea {
+    border: 1px solid #e9e4f1;
+    background: #faf9fd;
+    border-radius: 10px;
+    padding: 11px 12px;
+    outline: none;
+    font-size: 11px;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.memory-card {
+    background: white;
+    border-radius: 17px;
+    overflow: hidden;
+    border: 1px solid #eee9f6;
+}
+
+.memory-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.memory-card div {
+    padding: 13px;
+}
+
+.memory-card p {
+    font-family: "Noto Sans Sinhala";
+    font-size: 12px;
+    margin: 0 0 8px;
+}
+
+.memory-card button {
+    border: 0;
+    background: none;
+    color: #ff5c83;
+    font-size: 10px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.empty-state {
+    grid-column: 1/-1;
+    text-align: center;
+    padding: 50px;
+    background: #fff;
+    border-radius: 18px;
+    color: #9b94ad;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.empty-state:first-letter {
+    font-size: 30px;
+}
+
+.empty-state b {
+    color: #4a435f;
+}
+
+.meme-maker {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 24px;
+    align-items: center;
+    background: white;
+    border: 1px solid #eee9f6;
+    border-radius: 22px;
+    padding: 24px;
+}
+
+.meme-preview {
+    aspect-ratio: 1/1;
+    background: linear-gradient(140deg, #ffdc72, #ff8eaa 55%, #aa8aff);
+    border: 8px solid #211d35;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    padding: 22px;
+    color: #211d35;
+    position: relative;
+    overflow: hidden;
+}
+
+.meme-top,
+.meme-bottom {
+    font-weight: 1000;
+    font-size: clamp(15px, 2.5vw, 25px);
+    text-shadow: 2px 2px white, -2px -2px white, 2px -2px white, -2px 2px white;
+    overflow-wrap: anywhere;
+}
+
+.meme-face {
+    font-size: clamp(80px, 15vw, 150px);
+}
+
+.meme-watermark {
+    position: absolute;
+    bottom: 5px;
+    right: 8px;
+    font-size: 8px;
+    font-weight: 1000;
+    letter-spacing: 1px;
+}
+
+.meme-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.meme-controls label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 10px;
+    font-weight: 1000;
+    color: #7f7895;
+}
+
+.meme-controls input,
+.meme-controls select {
+    width: 100%;
+    color: #29243d;
+}
+
+.tiny-note {
+    font-size: 9px;
+    color: #9b94ad;
+    margin: 0;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+}
+
+.game-card {
+    background: white;
+    border: 1px solid #eee9f6;
+    border-radius: 20px;
+    padding: 23px;
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.game-icon {
+    font-size: 37px;
+}
+
+.game-card h3 {
+    font-family: "Noto Sans Sinhala";
+    font-size: 16px;
+    margin: 12px 0 5px;
+}
+
+.game-card>p {
+    font-size: 11px;
+    color: #928ba5;
+    line-height: 1.6;
+    margin: 0 0 16px;
+}
+
+.picker-result,
+.challenge-box {
+    background: #f1edff;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    width: 100%;
+    font-family: "Noto Sans Sinhala";
+    font-weight: 1000;
+    font-size: 17px;
+    margin: 5px 0 15px;
+    min-height: 56px;
+    display: grid;
+    place-items: center;
+}
+
+.game-card .btn {
+    margin-top: auto;
+}
+
+.quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.quiz-options button {
+    border: 1px solid #e9e4f1;
+    background: #faf9fd;
+    border-radius: 9px;
+    padding: 9px 5px;
+    font-size: 10px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.quiz-options button:hover {
+    border-color: #765cf4;
+}
+
+.quiz-feedback {
+    min-height: 22px;
+    font-weight: 900;
+    color: #765cf4;
+}
+
+.poll-layout {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.poll-card,
+.poll-side {
+    background: white;
+    border: 1px solid #eee9f6;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.poll-tag {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #9a91b0;
+    font-weight: 1000;
+}
+
+.poll-card h2 {
+    font-family: "Noto Sans Sinhala";
+    font-size: 20px;
+}
+
+.poll-options {
+    display: grid;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.poll-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid #eee9f6;
+    border-radius: 11px;
+    cursor: pointer;
+    font-family: "Noto Sans Sinhala";
+    font-size: 12px;
+}
+
+.poll-option input {
+    accent-color: #765cf4;
+}
+
+.poll-results {
+    margin-top: 16px;
+    display: grid;
+    gap: 9px;
+}
+
+.result-row {
+    font-size: 10px;
+    color: #726b88;
+}
+
+.result-bar {
+    height: 7px;
+    background: #eeeaf7;
+    border-radius: 10px;
+    margin-top: 5px;
+    overflow: hidden;
+}
+
+.result-bar span {
+    display: block;
+    height: 100%;
+    background: #8b73fa;
+    border-radius: 10px;
+}
+
+.poll-side {
+    background: #211d35;
+    color: white;
+}
+
+.side-emoji {
+    font-size: 50px;
+}
+
+.poll-side h3 {
+    font-family: "Noto Sans Sinhala";
+}
+
+.poll-side p {
+    font-size: 11px;
+    color: #b9b2ce;
+    line-height: 1.7;
+}
+
+.award-chip {
+    border: 1px solid #ffffff22;
+    border-radius: 9px;
+    padding: 9px;
+    margin-top: 8px;
+    font-size: 9px;
+    font-weight: 1000;
+    letter-spacing: 1px;
+}
+
+.wall-compose {
+    background: white;
+    border: 1px solid #eee9f6;
+    border-radius: 18px;
+    padding: 18px;
+    display: grid;
+    gap: 10px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.wall-compose textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.wall-compose .btn {
+    justify-self: start;
+}
+
+.wall-list {
+    max-width: 700px;
+    margin: 20px auto;
+    display: grid;
+    gap: 10px;
+}
+
+.wall-post {
+    background: white;
+    border: 1px solid #eee9f6;
+    border-radius: 15px;
+    padding: 16px;
+}
+
+.wall-post-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.wall-post strong {
+    font-family: "Noto Sans Sinhala";
+    font-size: 12px;
+}
+
+.wall-post time {
+    font-size: 9px;
+    color: #aaa3b8;
+}
+
+.wall-post p {
+    font-family: "Noto Sans Sinhala";
+    font-size: 12px;
+    line-height: 1.8;
+    color: #6e6784;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+.delete-post {
+    border: 0;
+    background: none;
+    color: #ff6a8f;
+    cursor: pointer;
+    font-size: 10px;
+}
+
+footer {
+    background: #211d35;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer .footer-brand {
+    font-family: "Noto Sans Sinhala";
+    font-weight: 1000;
+    font-size: 20px;
+}
+
+footer p {
+    font-family: "Noto Sans Sinhala";
+    font-size: 11px;
+    color: #b9b2ce;
+}
+
+footer span {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #837c9c;
+    font-weight: 900;
+}
+
+.toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translate(-50%, 20px);
+    background: #211d35;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 900;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.25s;
+    z-index: 50;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+@media (max-width: 900px) {
+    .topbar {
+        padding: 0 20px;
+    }
+    .topbar nav {
+        gap: 0;
+    }
+    .nav-link {
+        font-size: 10px;
+        padding: 9px 8px;
+    }
+    .hero {
+        gap: 10px;
+    }
+    .people-grid,
+    .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 680px) {
+    .topbar {
+        height: 68px;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    .topbar nav {
+        display: none;
+        position: absolute;
+        top: 67px;
+        left: 12px;
+        right: 12px;
+        background: white;
+        padding: 12px;
+        border-radius: 15px;
+        box-shadow: 0 15px 35px #211d3522;
+        flex-direction: column;
+    }
+    .topbar nav.open {
+        display: flex;
+    }
+    .nav-link {
+        font-size: 12px;
+    }
+    .page {
+        padding: 35px 17px 60px;
+    }
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 25px 0 45px;
+    }
+    .hero-art {
+        height: 300px;
+        grid-row: 1;
+    }
+    .planet {
+        width: 220px;
+        height: 220px;
+    }
+    .planet i {
+        font-size: 75px;
+    }
+    .planet span {
+        font-size: 48px;
+    }
+    .sticker-top {
+        right: 0;
+        top: 15px;
+    }
+    .sticker-bottom {
+        bottom: 12px;
+    }
+    .hero h1 {
+        font-size: 43px;
+    }
+    .hero-stats {
+        gap: 17px;
+    }
+    .hero-stats b {
+        font-size: 20px;
+    }
+    .hero-stats span {
+        font-size: 7px;
+    }
+    .home-grid,
+    .people-grid,
+    .games-grid,
+    .memory-grid {
+        grid-template-columns: 1fr;
+    }
+    .feature-card {
+        padding: 15px;
+    }
+    .upload-panel {
+        align-items: stretch;
+        flex-direction: column;
+    }
+    .upload-panel form {
+        display: grid;
+    }
+    .upload-panel input[type="file"] {
+        max-width: none;
+    }
+    .meme-maker {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+    .meme-preview {
+        max-width: 430px;
+        width: 100%;
+        margin: auto;
+    }
+    .poll-layout {
+        grid-template-columns: 1fr;
+    }
+    .section-heading {
+        align-items: start;
+    }
+    .quote-card {
+        padding: 20px;
+    }
+    .quote-card p {
+        font-size: 13px;
+    }
+    .page-intro h1 {
+        font-size: 36px;
+    }
+}
+
+
+/* ==================================
+   KAPUTI UNIVERSE — DARK THEME
+================================== */
+
+:root {
+    color-scheme: dark;
+    --bg: #0b0b12;
+    --surface: #151522;
+    --surface-2: #1d1b2b;
+    --border: #302b40;
+    --text: #f4f0ff;
+    --muted: #aaa3bd;
+    --purple: #987bff;
+    --pink: #ff70ad;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+.topbar {
+    background: rgba(11, 11, 18, .90);
+    border-color: var(--border);
+}
+
+.brand small,
+.nav-link,
+.hero-text,
+.page-intro p,
+.section-note {
+    color: var(--muted);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: var(--purple);
+    color: white;
+}
+
+.hero h1 span,
+.page-intro h1 span {
+    color: var(--pink);
+}
+
+.hero-sub b,
+.text-btn {
+    color: var(--purple);
+}
+
+.btn-ghost {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.quote-card,
+.poll-side,
+footer {
+    background: #171425;
+    color: var(--text);
+}
+
+.feature-pink {
+    background: #351b2c;
+}
+
+.feature-yellow {
+    background: #332b19;
+}
+
+.feature-blue {
+    background: #20203b;
+}
+
+.feature-card p,
+.person-card p,
+.game-card>p,
+.poll-side p {
+    color: var(--muted);
+}
+
+.person-card,
+.game-card,
+.upload-panel,
+.memory-card,
+.meme-maker,
+.poll-card,
+.wall-compose,
+.wall-post {
+    background: var(--surface);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+.person-head span,
+.kicker,
+.eyebrow {
+    color: #b4a4ff;
+}
+
+.person-card p,
+.wall-post p {
+    color: #c5bdd5;
+}
+
+.person-tag {
+    background: var(--surface-2);
+    color: #d9ccff;
+}
+
+.meme-controls input,
+.meme-controls select,
+.wall-compose input,
+.wall-compose textarea,
+.upload-panel input[type="text"] {
+    background: var(--surface-2);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.meme-controls label {
+    color: #c8bfdc;
+}
+
+.quiz-options button,
+.poll-option {
+    background: var(--surface-2);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.poll-option:hover,
+.quiz-options button:hover {
+    border-color: var(--purple);
+}
+
+.poll-results,
+.result-row {
+    color: #d0c8df;
+}
+
+.result-bar {
+    background: #302a40;
+}
+
+.notice {
+    background: #211c35;
+    color: #c7bddc;
+}
+
+.empty-state {
+    background: var(--surface);
+    color: var(--muted);
+}
+
+.empty-state b {
+    color: var(--text);
+}
+
+.wall-post time,
+.tiny-note {
+    color: var(--muted);
+}
+
+.sticker {
+    background: #211d35;
+    color: white;
+    border-color: #51476c;
+    box-shadow: 5px 6px 0 #08070d;
+}
+
+footer p {
+    color: var(--muted);
+}
+
+.orb-one,
+.orb-two,
+.orb-three {
+    opacity: .12;
+}
+
+::selection {
+    background: #987bff;
+    color: white;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--purple) !important;
+    box-shadow: 0 0 0 3px #987bff22;
+}
